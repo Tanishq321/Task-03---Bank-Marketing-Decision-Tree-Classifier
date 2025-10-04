@@ -1,6 +1,5 @@
 """
 Task 03 - Bank Marketing: Decision Tree Classifier
-Author: Intern <Your Name>
 Description:
     Build a Decision Tree Classifier on the UCI Bank Marketing dataset.
     Steps:
